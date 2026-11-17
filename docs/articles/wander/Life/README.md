@@ -1,6 +1,9 @@
 ---
 title: 随记
 article: false
+dir:
+  text: Life
+  link: true
 ---
 ## 学习
 chrome支持翻译成中文 浏览器栏最右侧点击翻译

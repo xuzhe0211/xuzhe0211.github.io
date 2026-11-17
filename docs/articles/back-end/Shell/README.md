@@ -1,6 +1,10 @@
 ---
 title: shell文档
 article: false
+dir:
+  text: Shell
+  link: true
+  order: 5
 ---
 ## linux下chmod-x的意思
 [linux下chmod-x的意思](/articles/back-end/Node/ztool.html#一、linux下chmod-x的意思)

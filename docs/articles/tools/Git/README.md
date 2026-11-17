@@ -3,6 +3,9 @@ title: Git 相关
 icon: fa6-brands:git-alt
 order: 4
 article: false
+dir:
+  text: Git
+  link: true
 ---
 
 ![git](./images/1.jpg)

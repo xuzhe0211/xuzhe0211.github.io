@@ -1,6 +1,9 @@
 ---
 title: 工作中问题简单记录
 article: false
+dir:
+  text: Work
+  link: true
 ---
 
 ## markdown 锚点设置

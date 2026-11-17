@@ -1,6 +1,7 @@
 ---
 autoGroup-0: 基础
 title: 打包 JavaScript 库的现代化指南
+article: true
 category:
   - 前端技术
 tag:

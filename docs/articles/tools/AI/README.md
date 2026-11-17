@@ -3,6 +3,9 @@ title: AI 工具
 icon: fa6-solid:robot
 order: 1
 article: false
+dir:
+  text: AI
+  link: true
 ---
 
 AI Agent ---AI人工智能体

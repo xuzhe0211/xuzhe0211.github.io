@@ -3,6 +3,9 @@ title: 其他工具
 icon: fa6-solid:toolbox
 order: 6
 article: false
+dir:
+  text: Other
+  link: true
 ---
 
 ## linux

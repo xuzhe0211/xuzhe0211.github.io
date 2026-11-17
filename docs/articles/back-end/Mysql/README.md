@@ -1,6 +1,10 @@
 ---
-title: Mysql
+title: Mysql基本使用
 article: false
+dir:
+  text: Mysql
+  link: true
+  order: 3
 ---
 
 ## 学习资料

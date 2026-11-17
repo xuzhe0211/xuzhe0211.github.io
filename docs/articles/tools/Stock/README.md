@@ -3,6 +3,9 @@ title: 股票指标
 icon: fa6-solid:chart-line
 order: 5
 article: false
+dir:
+  text: Stock
+  link: true
 ---
 
 ## 指标

@@ -3,6 +3,9 @@ title: Chrome 浏览器
 icon: fa6-brands:chrome
 order: 2
 article: false
+dir:
+  text: Chrome
+  link: true
 ---
 
 ## chrome设置

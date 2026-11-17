@@ -1,5 +1,6 @@
 ---
 title: Leaflet
+article: true
 category:
   - 前端技术
 tag:

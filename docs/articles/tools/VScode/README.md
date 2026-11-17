@@ -3,6 +3,9 @@ title: VSCode 插件
 icon: fa6-solid:code
 order: 3
 article: false
+dir:
+  text: VScode
+  link: true
 ---
 
 ## Postcode

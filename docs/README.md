@@ -3,7 +3,7 @@ home: true
 layout: BlogHome
 icon: house
 title: 主页 index
-heroImage: /avatar.png
+heroImage: avatar.png
 heroText: xz 
 heroFullScreen: true
 bgImage: covers/8b386a05eddfb909792506bdd947d0a5590d64c9.jpg
@@ -18,11 +18,6 @@ projects:
     name: 笔记
     desc: 随笔, 感想, 生活中的一点..小事
     link: /articles/
-
-  # - icon: gears
-  #   name: 苏の百宝箱
-  #   desc: 各种各样奇奇怪怪的小工具(?)
-  #   link: /kits/
 
   - icon: bxl:github
     name: Github Profile

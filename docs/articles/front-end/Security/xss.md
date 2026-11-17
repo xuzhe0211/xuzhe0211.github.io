@@ -1,5 +1,6 @@
 ---
 title: 前端安全系列（一）：如何防止XSS攻击？
+article: true
 category:
   - 前端技术
 tag:

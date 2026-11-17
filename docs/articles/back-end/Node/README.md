@@ -1,6 +1,10 @@
 ---
 title: 如何构建一个高可用的node环境
 article: false
+dir:
+  text: Node
+  link: true
+  order: 1    
 ---
 主要解决的问题
 - 故障恢复

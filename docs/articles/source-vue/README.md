@@ -1,6 +1,9 @@
 ---
 title: Object.defineProperty vs proxy
 article: false
+dir:
+  text: Vue
+  link: true
 ---
 [web前端面试 - 面试官系列](https://vue3js.cn/interview/)
 ## 问题

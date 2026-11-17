@@ -1,6 +1,7 @@
 ---
 autoGroup-1: Tips API
 title: Vue plugins(插件)
+article: true
 category:
   - 源码学习
 tag:

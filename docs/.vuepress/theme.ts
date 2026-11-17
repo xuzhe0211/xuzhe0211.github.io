@@ -13,6 +13,7 @@ export default hopeTheme(
 		},
 
 		favicon: '/app.jpeg',
+		logo: '/avatar.png',
 
 		repo: 'xuzhe0211/xuzhe0211.github.io',
 
@@ -35,6 +36,7 @@ export default hopeTheme(
 			name: 'xz',
 			description: '前端 · 源码 · 生活笔记',
 			intro: '/intro.html',
+			avatar: '/avatar.png',
 			medias: {
 				github: 'https://github.com/xuzhe0211/xuzhe0211.github.io',
 				email: 'mailto:xuzhe-0211@163.com'

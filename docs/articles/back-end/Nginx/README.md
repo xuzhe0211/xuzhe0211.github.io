@@ -1,6 +1,10 @@
 ---
-title: Nginx
+title: Nginx基本使用
 article: false
+dir:
+  text: Nginx
+  link: true
+  order: 4
 ---
 ```shell
 $ docker run --name nginx01 -p 8081:80 -v /Users/xuzhe/Desktop/nginx/conf.d/:/etc/nginx/conf.d/ -v /Users/xuzhe/Desktop/nginx/www/:/var/www/html/ -d nginx
